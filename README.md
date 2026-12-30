@@ -1,2 +1,2 @@
-# daily-post-images
+# heiwa-daily-post-images
 Temporary image hosting
